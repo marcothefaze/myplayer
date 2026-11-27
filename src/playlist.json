@@ -495,6 +495,15 @@
     "copertina": "assets/covers/NON_E_SSG_COVER.png"
   },
   {
+    "id": "JukeMaster",
+    "titolo": "JukeMaster",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 113,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/JukeMaster.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
     "id": "CACAO_ACUSTIC_LIVE",
     "titolo": "CACAO ACUSTIC LIVE",
     "artista": "Artista sconosciuto",
