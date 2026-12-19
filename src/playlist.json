@@ -468,6 +468,15 @@
     "copertina": "assets/covers/NON_E_SSG_COVER.png"
   },
   {
+    "id": "BoomerangTop",
+    "titolo": "BoomerangTop",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 159,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/BoomerangTop.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
     "id": "paura.ancora.afghanistan-",
     "titolo": "Paura.Ancora.Afghanistan",
     "artista": "Artista sconosciuto",
