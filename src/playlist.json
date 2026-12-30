@@ -396,123 +396,6 @@
     "copertina": "assets/covers/LUCCIOLE_-_SSG.jpg"
   },
   {
-    "id": "RetoricaMIX",
-    "titolo": "Retorica",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 280,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/RetoricaMIX.mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "Sguardi",
-    "titolo": "Sguardi",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 134,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Sguardi.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "io_sono_swag_special",
-    "titolo": "Io sono SWAG",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 133,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/io sono swag special.mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "Goleador",
-    "titolo": "Goleador",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 130,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Goleador.mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "chi_lha_vista",
-    "titolo": "Chi l'ha Vista?",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 193,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/chi lha vista.mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "gta_viMastereMIX",
-    "titolo": "Gta VI",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 201,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/gta vi.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "NON_POSSONON_VOGLIO",
-    "titolo": "Non Posso/Non Voglio",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 131,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/NON POSSONON VOGLIO .mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "PROCLUB",
-    "titolo": "PROCLUB",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 122,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/PROCLUB.mp3?v=2",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "BoomerangTop",
-    "titolo": "BoomerangTop",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 159,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/BoomerangTop.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "paura.ancora.afghanistan-",
-    "titolo": "Paura.Ancora.Afghanistan",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 300,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/paura.ancora.afghanistan-.mp3",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "Formica nel Vino",
-    "titolo": "Formica nel Vino",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 139,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Formica nel Vino.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "Muovilo",
-    "titolo": "Muovi",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 222,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Muovi.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
-    "id": "JukeMaster",
-    "titolo": "Jukebox",
-    "artista": "Artista sconosciuto",
-    "album": "Non è SSG",
-    "durata": 113,
-    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/JukeMaster.m4a",
-    "copertina": "assets/covers/NON_E_SSG_COVER.png"
-  },
-  {
     "id": "CACAO_ACUSTIC_LIVE",
     "titolo": "CACAO ACUSTIC LIVE",
     "artista": "Artista sconosciuto",
@@ -673,5 +556,122 @@
     "durata": 172,
     "file": "assets/audio/Testamento - ssg/Testamento.mp3",
     "copertina": "assets/covers/Testamento_-_ssg.jpeg"
+  },
+  {
+    "id": "Formica nel Vino",
+    "titolo": "Formica nel Vino",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 139,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Formica nel Vino.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "JukeMaster",
+    "titolo": "Jukebox",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 113,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/JukeMaster.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "Muovilo",
+    "titolo": "Muovi",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 222,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Muovi.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "Goleador",
+    "titolo": "Goleador",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 130,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Goleador.mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "gta_viMastereMIX",
+    "titolo": "Gta VI",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 201,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/gta vi.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "BoomerangTop",
+    "titolo": "BoomerangTop",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 159,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/BoomerangTop.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "PROCLUB",
+    "titolo": "PROCLUB",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 122,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/PROCLUB.mp3?v=2",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "io_sono_swag_special",
+    "titolo": "Io sono SWAG",
+    "artista": "Artista sconosciuto",
+    "album": "Non è SSG",
+    "durata": 133,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/io sono swag special.mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "RetoricaMIX",
+    "titolo": "Retorica",
+    "artista": "Artista sconosciuto",
+    "album": "Singoli & Extra",
+    "durata": 280,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/RetoricaMIX.mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "Sguardi",
+    "titolo": "Sguardi",
+    "artista": "Artista sconosciuto",
+    "album": "Singoli & Extra",
+    "durata": 134,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/Sguardi.m4a",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "chi_lha_vista",
+    "titolo": "Chi l'ha Vista?",
+    "artista": "Artista sconosciuto",
+    "album": "Singoli & Extra",
+    "durata": 193,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/chi lha vista.mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "NON_POSSONON_VOGLIO",
+    "titolo": "Non Posso/Non Voglio",
+    "artista": "Artista sconosciuto",
+    "album": "Singoli & Extra",
+    "durata": 131,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/NON POSSONON VOGLIO .mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
+  },
+  {
+    "id": "paura.ancora.afghanistan-",
+    "titolo": "Paura.Ancora.Afghanistan",
+    "artista": "Artista sconosciuto",
+    "album": "Singoli & Extra",
+    "durata": 300,
+    "file": "assets/audio/NUOVI PEZZI MASTER E MIX/paura.ancora.afghanistan-.mp3",
+    "copertina": "assets/covers/NON_E_SSG_COVER.png"
   }
 ]
